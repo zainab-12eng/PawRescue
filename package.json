@@ -1,0 +1,19 @@
+{
+  "name": "pawrescue",
+  "version": "4.0.0",
+  "description": "PawRescue: Stray Animal Rescue and Care Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongodb": "^6.8.0",
+    "multer": "^1.4.5-lts.1"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
